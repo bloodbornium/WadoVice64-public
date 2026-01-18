@@ -1,0 +1,11 @@
+extern const GeoLayout pss_area_1_geo[];
+extern const GeoLayout pss_area_1[];
+extern const Collision pss_area_1_collision[];
+extern const MacroObject pss_area_1_macro_objs[];
+extern u8 pss_dl_CASTLE_COURTYARD_117_i8[];
+extern Vtx pss_dl_Level_Mesh_mesh_layer_1_vtx_cull[8];
+extern Vtx pss_dl_Level_Mesh_mesh_layer_1_vtx_0[96];
+extern Gfx pss_dl_Level_Mesh_mesh_layer_1_tri_0[];
+extern Gfx mat_pss_dl_testroom[];
+extern Gfx mat_revert_pss_dl_testroom[];
+extern Gfx pss_dl_Level_Mesh_mesh_layer_1[];

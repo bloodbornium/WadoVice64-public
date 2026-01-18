@@ -1,0 +1,14 @@
+extern const GeoLayout parasol_geo[];
+extern u8 parasol_YOSHIS_ISLAND_64_31384660_2_1_DC380BAE_ciByRGBA_ci8[];
+extern u8 parasol_YOSHIS_ISLAND_64_31384660_2_1_DC380BAE_ciByRGBA_pal_rgba16[];
+extern u8 parasol_YOSHIS_ISLAND_64_FCB656BC_4_1_all_ia8[];
+extern Vtx parasol_ParasolModel_mesh_layer_1_vtx_cull[8];
+extern Vtx parasol_ParasolModel_mesh_layer_1_vtx_0[48];
+extern Gfx parasol_ParasolModel_mesh_layer_1_tri_0[];
+extern Vtx parasol_ParasolModel_mesh_layer_1_vtx_1[8];
+extern Gfx parasol_ParasolModel_mesh_layer_1_tri_1[];
+extern Gfx mat_parasol_parasol[];
+extern Gfx mat_revert_parasol_parasol[];
+extern Gfx mat_parasol_parasol2[];
+extern Gfx mat_revert_parasol_parasol2[];
+extern Gfx parasol_ParasolModel_mesh_layer_1[];

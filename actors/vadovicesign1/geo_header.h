@@ -1,0 +1,13 @@
+extern const GeoLayout vadovicesign1_geo[];
+extern u8 vadovicesign1_Banjo_Kazooie_D5572380_2_0_6918A6DB_ciByRGBA_i8[];
+extern u8 vadovicesign1_wadoVice1_rgba16[];
+extern Vtx vadovicesign1_VadoViceSign_mesh_layer_1_vtx_cull[8];
+extern Vtx vadovicesign1_VadoViceSign_mesh_layer_1_vtx_0[56];
+extern Gfx vadovicesign1_VadoViceSign_mesh_layer_1_tri_0[];
+extern Vtx vadovicesign1_VadoViceSign_mesh_layer_1_vtx_1[28];
+extern Gfx vadovicesign1_VadoViceSign_mesh_layer_1_tri_1[];
+extern Gfx mat_vadovicesign1_parapet[];
+extern Gfx mat_revert_vadovicesign1_parapet[];
+extern Gfx mat_vadovicesign1_VadoViceSign1[];
+extern Gfx mat_revert_vadovicesign1_VadoViceSign1[];
+extern Gfx vadovicesign1_VadoViceSign_mesh_layer_1[];

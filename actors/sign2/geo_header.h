@@ -1,0 +1,14 @@
+extern const GeoLayout sign2_geo[];
+extern u8 sign2_nope_ci8[];
+extern u8 sign2_nope_pal_rgba16[];
+extern u8 sign2_YOSHIS_ISLAND_64_62F8EB01_4_1_all_ia8[];
+extern Vtx sign2_NoSign_mesh_layer_1_vtx_cull[8];
+extern Vtx sign2_NoSign_mesh_layer_1_vtx_0[4];
+extern Gfx sign2_NoSign_mesh_layer_1_tri_0[];
+extern Vtx sign2_NoSign_mesh_layer_1_vtx_1[12];
+extern Gfx sign2_NoSign_mesh_layer_1_tri_1[];
+extern Gfx mat_sign2_NoSign[];
+extern Gfx mat_revert_sign2_NoSign[];
+extern Gfx mat_sign2_star8mat1[];
+extern Gfx mat_revert_sign2_star8mat1[];
+extern Gfx sign2_NoSign_mesh_layer_1[];
